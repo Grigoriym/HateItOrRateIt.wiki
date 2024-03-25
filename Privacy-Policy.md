@@ -35,7 +35,11 @@ The Service Provider may disclose User Provided and Automatically Collected Info
 
 **What are my opt-out rights?**
 
-You can halt all collection of information by the Application easily by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+You have several options to control the collection of information by the Application.
+
+1. Uninstalling the Application: You can completely halt all collection of information by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+
+2. Disabling Analytics and Crash Collection: You can also selectively disable the collection of analytics and crash data within the Application. To do this, navigate to the Settings screen of the Application and adjust the relevant settings. Please note that disabling analytics and crash collection may limit our ability to improve the Application based on user behavior and resolve technical issues
 
 **Data Retention Policy, Managing Your Information**
 
