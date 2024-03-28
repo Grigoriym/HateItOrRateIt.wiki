@@ -13,3 +13,7 @@ Welcome to the HateItOrRateIt wiki!
 3. **Temp folder**: the folder where we store newly added images in the product
    being edited, so that we can remove them easily in case of reverting.
    e.g., `files/products/1_2024-01-18_15-49-21_temp`
+
+## Useful Gradle commands
+1. ./gradlew check
+2. ./gradlew jacocoAggregatedReport
