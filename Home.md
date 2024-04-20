@@ -17,3 +17,6 @@ Welcome to the HateItOrRateIt wiki!
 ## Useful Gradle commands
 1. ./gradlew check
 2. ./gradlew jacocoAggregatedReport
+
+## Something useful
+1. Remove all local branches except the "master" for Windows: `git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }`
