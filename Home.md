@@ -22,3 +22,9 @@ Welcome to the HateItOrRateIt wiki!
 
 ## Something useful
 1. Remove all local branches except the "master" for Windows: `git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }`
+2. Prepare google-services.json for github secrets
+`fun encodeFileToBase64(filePath: String): String {`
+    `val bytes = File(filePath).readBytes()`
+    `val result = Base64.getEncoder().encodeToString(bytes)`
+    `return result`
+`}`
