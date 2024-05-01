@@ -29,3 +29,4 @@ Welcome to the HateItOrRateIt wiki!
     `val result = Base64.getEncoder().encodeToString(bytes)`
     `return result`
 `}`
+3. Which version of sqlite is used in every android version: https://developer.android.com/reference/android/database/sqlite/package-summary.html
