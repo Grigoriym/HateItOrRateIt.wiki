@@ -30,3 +30,7 @@ Welcome to the HateItOrRateIt wiki!
     `return result`
 `}`
 3. Which version of sqlite is used in every android version: https://developer.android.com/reference/android/database/sqlite/package-summary.html
+4. To use modules-graph-assert with Graphviz on Windows, 
+a. we need to install Graphviz
+b. In the project run this command: `./gradlew generateModulesGraphvizText -P modules.graph.output.gv=result.dot`
+c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o result.svg`
