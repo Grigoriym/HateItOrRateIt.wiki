@@ -20,6 +20,7 @@ Welcome to the HateItOrRateIt wiki!
 3. ./gradlew app:cAT
 4. ./gradlew data:db:cAT
 5. ./gradlew addKtlintCheckGitPreCommitHook
+6. ./gradlew generateModulesGraphStatistics
 
 ## Something useful
 1. Remove all local branches except the "master" for Windows: `git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }`
