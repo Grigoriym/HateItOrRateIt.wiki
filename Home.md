@@ -35,3 +35,11 @@ Welcome to the HateItOrRateIt wiki!
 a. we need to install Graphviz
 b. In the project run this command: `./gradlew generateModulesGraphvizText -P modules.graph.output.gv=result.dot`
 c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o result.svg`
+
+## Release
+1. git checkout -b release/v.... from master
+2. git add .
+3. git commit -m "message"
+4. git tag -a v1.0-4 -m "Release v1.0-4"
+5. git push origin v1.0-4
+6. Release ci workflow should start automatically
