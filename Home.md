@@ -46,3 +46,11 @@ c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o res
 7. git checkout master
 8. git merge release/v1.1-7
 9. git push origin master
+
+## Fix current release workflow
+If you pushed release and release tag but the release workflow fails, here are the actions:
+1. git tag -d v1.2.0
+2. git push origin --delete v1.2.0
+3. do the changed and push them to the release branch
+4. git tag -a v1.2.0 -m "Release v1.2.0"
+5. git push origin v1.2.0
