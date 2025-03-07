@@ -38,17 +38,17 @@ b. In the project run this command: `./gradlew generateModulesGraphvizText -P mo
 c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o result.svg`
 
 ## Release
-1. git checkout -b release/v.... from master
+1. git checkout -b release/v1.3.0 from master
 2. git add .
 3. git commit -m "message"
-4. git tag -a v1.0-4 -m "Release v1.0-4"
-5. git push origin v1.0-4
+4. git push origin v1.3.0
+5. git tag -a v1.3.0 -m "Release v1.3.0"
 6. Release ci workflow should start automatically
 7. git checkout master
-8. git merge release/v1.1-7
+8. git merge release/v1.3.0
 9. git push origin master
-10. git branch -d release/v1.1-7
-11. git push origin --delete release/v1.1-7
+10. git branch -d release/v1.3.0
+11. git push origin --delete release/v1.3.0
 
 ## Fix current release workflow
 If you pushed release and release tag but the release workflow fails, here are the actions:
