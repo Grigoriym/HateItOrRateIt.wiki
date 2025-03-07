@@ -54,6 +54,6 @@ c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o res
 If you pushed release and release tag but the release workflow fails, here are the actions:
 1. git tag -d v1.2.0
 2. git push origin --delete v1.2.0
-3. do the changed and push them to the release branch
+3. make changes and push them to the release branch
 4. git tag -a v1.2.0 -m "Release v1.2.0"
 5. git push origin v1.2.0
