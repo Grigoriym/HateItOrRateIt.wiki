@@ -57,3 +57,8 @@ If you pushed release and release tag but the release workflow fails, here are t
 3. make changes and push them to the release branch
 4. git tag -a v1.2.0 -m "Release v1.2.0"
 5. git push origin v1.2.0
+
+## How to use fastlane on Windows
+1. Install msys2: https://www.msys2.org/
+2. Use msys2 terminal to do fastlane stuff
+3. To go windows folder: cd /d/
