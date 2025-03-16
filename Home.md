@@ -58,3 +58,4 @@ If you pushed release and release tag but the release workflow fails, here are t
 
 ## How to use fastlane on Windows
 1. Use WSL
+2. This ruby-bundle-stuff is pain in the ass, some fixes: apt-get install -y build-essential
