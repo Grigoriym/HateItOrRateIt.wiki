@@ -57,6 +57,4 @@ If you pushed release and release tag but the release workflow fails, here are t
 5. git push origin v1.2.0
 
 ## How to use fastlane on Windows
-1. Install msys2: https://www.msys2.org/
-2. Use msys2 terminal to do fastlane stuff
-3. To go windows folder: cd /d/
+1. Use WSL
