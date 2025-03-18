@@ -1,0 +1,11 @@
+Here I will present info that I did to submit my ap on f-droid.
+
+1. Did some code changes for f-droid particularly. [The first release with f-droid builds](https://gitlab.com/fdroid/rfp/-/issues/3042). https://github.com/Grigoriym/HateItOrRateIt/pull/237
+
+1.1. The main problem was removing google services from the build. After checking the app in jadx, I didn't notice any google stuff in f-droid build. Let's see if that will suffice.
+
+2. Submission ticket for f-droid: https://gitlab.com/fdroid/rfp/-/issues/3042
+
+3. Interesting Analysis report from F-Droid Bot on the app. https://gitlab.com/fdroid/rfp/-/issues/3042#note_2398771495
+
+4. An article about gradle security issue: https://commonsware.com/blog/2016/09/19/reminder-check-projects-before-importing.html and https://commonsware.com/blog/2023/01/28/applying-distributionSha256Sum-gradle-android-studio.html
