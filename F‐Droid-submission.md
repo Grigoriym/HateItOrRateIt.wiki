@@ -9,3 +9,5 @@ Here I will present info that I did to submit my ap on f-droid.
 3. Interesting Analysis report from F-Droid Bot on the app. https://gitlab.com/fdroid/rfp/-/issues/3042#note_2398771495
 
 4. An article about gradle security issue: https://commonsware.com/blog/2016/09/19/reminder-check-projects-before-importing.html and https://commonsware.com/blog/2023/01/28/applying-distributionSha256Sum-gradle-android-studio.html
+
+5. [MR for app recipe](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/22247)
