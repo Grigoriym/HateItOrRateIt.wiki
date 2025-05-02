@@ -41,7 +41,7 @@ c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o res
 1. git checkout -b release/v1.3.0 from master
 2. git add .
 3. git commit -m "message"
-4. git push origin v1.3.0
+4. git push origin release/v1.3.0
 5. git tag -a v1.3.0 -m "Release v1.3.0"
 6. Release ci workflow should start automatically
 7. Pull request can be created and after success can be merged into master
