@@ -10,7 +10,8 @@
 6.2 git push origin v1.3.3
 6.3 Release ci workflow should start automatically
 
-## Fix current release workflow (deprecated, since a tag needs to be pushed after pr is merged)
+## Fix current release workflow
+(deprecated, since a tag needs to be pushed after pr is merged)
 If you pushed release and release tag but the release workflow fails, here are the actions:
 1. git tag -d v1.2.0
 2. git push origin --delete v1.2.0
