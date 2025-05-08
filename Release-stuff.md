@@ -4,11 +4,11 @@
 3. git commit -m "message"
 4. git push origin release/v1.3.3
 5. Create PR
-5.1 Once ready, push PR into master
+5.1. Once ready, push PR into master
 6. Checkout master branch
-6.1 git tag -a v1.3.3 -m "Release v1.3.3"
-6.2 git push origin v1.3.3
-6.3 Release ci workflow should start automatically
+6.1. git tag -a v1.3.3 -m "Release v1.3.3"
+6.2. git push origin v1.3.3
+6.3. Release ci workflow should start automatically
 
 ## Fix current release workflow
 (deprecated, since a tag needs to be pushed after pr is merged)
