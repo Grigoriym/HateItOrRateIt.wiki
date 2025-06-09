@@ -11,3 +11,7 @@ Here I will present info that I did to submit my ap on f-droid.
 4. An article about gradle security issue: https://commonsware.com/blog/2016/09/19/reminder-check-projects-before-importing.html and https://commonsware.com/blog/2023/01/28/applying-distributionSha256Sum-gradle-android-studio.html
 
 5. [MR for app recipe](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/22247)
+
+
+Update gradle wrapper:
+ ./gradlew wrapper --gradle-version 8.13 --gradle-distribution-sha256-sum 20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78
