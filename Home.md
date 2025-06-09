@@ -4,7 +4,7 @@ Welcome to the HateItOrRateIt wiki!
 2. [FDroid Privacy policy](https://github.com/Grigoriym/HateItOrRateIt/wiki/FDroid-Privacy-policy)
 
 
-## Definitionshttps://github.com/Grigoriym/HateItOrRateIt/wiki/Home/_history
+## Definitions
 
 1. **Original folder**: the folder that is created upon creating the Product with
    images, e.g., `files/products/1_2024-01-18_15-49-21`
