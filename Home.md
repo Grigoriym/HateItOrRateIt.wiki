@@ -24,7 +24,7 @@ Welcome to the HateItOrRateIt wiki!
 6. ./gradlew generateModulesGraphStatistics
 
 ## Something useful
-1. Remove all local branches except the "master" for Windows: `git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }`
+1. Remove all local branches except the "master" for Windows: `git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' -and $_ -ne 'dev' } | %{ git branch -D $_ }`
 2. Prepare google-services.json for github secrets
 `fun encodeFileToBase64(filePath: String): String {`
     `val bytes = File(filePath).readBytes()`
