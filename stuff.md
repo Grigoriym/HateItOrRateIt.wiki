@@ -27,3 +27,9 @@
 
 ## Codecov Graph
 https://codecov.io/gh/Grigoriym/HateItOrRateIt/graphs/tree.svg?token=EPFJKZ1EJ7
+
+## Learnings
+
+1. No need to pass data to viewModel by hand. SavedStateHandle can do all the work
+2. Android Navigation does not support nullable Long values. More info
+   [here](https://developer.android.com/guide/navigation/use-graph/pass-data#supported_argument_types)
