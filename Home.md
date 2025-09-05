@@ -36,6 +36,7 @@ Welcome to the HateItOrRateIt wiki!
 a. we need to install Graphviz
 b. In the project run this command: `./gradlew generateModulesGraphvizText -P modules.graph.output.gv=result.dot`
 c. To convert the dot file to svg use this command: `dot -Tsvg result.dot -o result.svg`
+5. If you want to run the robolectric on several SDK APIs (by specifying Config.sdk), then run tests through the class, not the specific test. Because running on a class will run the tests on specified skds, while running a specific test will run it only on one sdk
 
 ## How to use fastlane on Windows
 1. Use WSL
