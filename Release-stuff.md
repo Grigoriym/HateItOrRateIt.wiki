@@ -8,5 +8,8 @@
 6. `git push origin release/v1.3.3   `                                                                                                                                                                                              
 7. Create PR to merge release branch into master
 8. Once merged: `git checkout master && git pull`                                                                                                                                                                                   
-9. git tag -a v1.3.3 -m "Release v1.3.3"                                                                                                                                                                                          
-10. git push origin v1.3.3   
+9. `git tag -a v1.3.3 -m "Release v1.3.3"   `                                                                                                                                                                                       
+10. `git push origin v1.3.3`
+11. `git checkout dev`                                                                                                                                                                                                        
+12. `git merge master` (brings release changes back to dev)
+13. `git push origin dev`
