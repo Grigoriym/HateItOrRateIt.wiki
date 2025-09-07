@@ -6,7 +6,7 @@
 4. Bump version and make release changes
 5. `git add . && git commit -m "Release v1.3.3"`                                                                                                                                                                                  
 6. `git push origin release/v1.3.3   `                                                                                                                                                                                              
-7. Create PR to merge release branch into master
+7. Create PR to merge release branch into master (don't squash)
 8. Once merged: `git checkout master && git pull`                                                                                                                                                                                   
 9. `git tag -a v1.3.3 -m "Release v1.3.3"   `                                                                                                                                                                                       
 10. `git push origin v1.3.3`
